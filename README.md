@@ -11,7 +11,7 @@
 
 官方地址：
 
-* [AI续费官网](https://cwx.aixufei.com)
+* [AI续费官网](https://cwxaichong.com/)
 
 下图是我在 2026 年 6 月 22 日抓到的 AI续费 官网首页截图，可以直接看到首页主打的就是 `ChatGPT Plus pro` 充值服务：
 
@@ -20,9 +20,9 @@
 
 根据 AI续费 官网 2026 年 6 月可见页面，目前站内已经覆盖这些 GPT / AI 相关产品与服务：
 
-* [ChatGPT Plus 代充](https://cwx.aixufei.com)
-* [ChatGPT Pro 充值](https://cwx.aixufei.com)
-* [ChatGPT Business 邀请加入](https://cwx.aixufei.com)
+* [ChatGPT Plus 代充](https://cwxaichong.com/)
+* [ChatGPT Pro 充值](https://cwxaichong.com/)
+* [ChatGPT Business 邀请加入](https://cwxaichong.com/)
 * API 额度充值
 * 官网首页还写明支持 `Codex` 等主流 AI 工具
 
@@ -69,7 +69,7 @@
 
 直达入口：
 
-* [ChatGPT Plus 充值](https://cwx.aixufei.com)
+* [ChatGPT Plus 充值](https://cwxaichong.com/)
 
 下面这张是  套餐页截图，当前页面能直接看到有各种方案，有plus，pro等：
 
@@ -91,7 +91,7 @@ GETGPT Pro 当前有单独的 `ChatGPT Pro` 页面，但不是自助下单，而
 
 直达入口：
 
-* [ChatGPT Pro 充值](https://cwx.aixufei.com)
+* [ChatGPT Pro 充值](https://cwxaichong.com/)
 
 这类用户通常包括：
 
@@ -107,7 +107,7 @@ GETGPT Pro 当前有单独的 `ChatGPT Pro` 页面，但不是自助下单，而
 
 直达入口：
 
-* [ChatGPT Business 邀请加入](https://cwx.aixufei.com)
+* [ChatGPT Business 邀请加入](https://cwxaichong.com/)
 
 如果你需要的是这些能力，那么 Business 往往比 Plus 更对路：
 
@@ -135,7 +135,7 @@ GETGPT Pro 当前有单独的 `ChatGPT Pro` 页面，但不是自助下单，而
 
 官网：
 
-* [AI续费官网 首页](https://cwx.aixufei.com)
+* [AI续费官网 首页](https://cwxaichong.com/)
 
 ## ChatGPT Plus 的核心价值到底是什么？
 
@@ -157,7 +157,7 @@ GETGPT Pro 当前有单独的 `ChatGPT Pro` 页面，但不是自助下单，而
 
 ### 第一步：打开 AI续费 官网
 
-* 官网地址：[https://cwx.aixufei.com](https://cwx.aixufei.com)
+* 官网地址：[https://cwxaichong.com/](https://cwxaichong.com/)
 
 首页主入口就是 `ChatGPT Plus 充值服务`。
 
@@ -224,8 +224,8 @@ GETGPT Pro 当前有单独的 `ChatGPT Pro` 页面，但不是自助下单，而
 
 参考页面：
 
-* [ChatGPT Plus](https://cwx.aixufei.com)
-* [ChatGPT Pro](https://cwx.aixufei.com)
+* [ChatGPT Plus](https://cwxaichong.com/)
+* [ChatGPT Pro](https://cwxaichong.com/)
 
 一句话理解就是：**Plus 适合大多数个人用户，Pro 适合高强度重度用户。**
 
@@ -235,7 +235,7 @@ GETGPT Pro 当前有单独的 `ChatGPT Pro` 页面，但不是自助下单，而
 
 参考页面：
 
-* [ChatGPT Business](https://cwx.aixufei.com)
+* [ChatGPT Business](https://cwxaichong.com/)
 
 
 ### 想写代码的话，建议选择ChatGPT Pro
@@ -247,6 +247,6 @@ GETGPT Pro 当前有单独的 `ChatGPT Pro` 页面，但不是自助下单，而
 
 如果你只想马上把 `ChatGPT Plus` 开起来，那就直接从首页走：
 
-* [立即访问 AI续费官网](https://cwx.aixufei.com)
+* [立即访问 AI续费官网](https://cwxaichong.com/)
 
 如果你不是个人轻度使用，而是高频用户或团队用户，也可以直接看Pro版本或者Business 
